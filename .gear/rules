@@ -1,0 +1,2 @@
+spec: mathgl.spec
+tar.gz: mathgl name=mathgl-@version@ base=mathgl-@version@
